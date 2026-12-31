@@ -14,6 +14,9 @@
   <img src="https://raw.githubusercontent.com/juju35/ha-orange-internet-on-the-move/main/custom_components/orange_internet_on_the_move/brand/icon@2x.png" alt="Orange Internet On the move" width="120" height="120">
 </p>
 
+<p align="center">💛 <b>Free and open source.</b> Support my work with a coffee or a <a href="https://github.com/juju35/ha-orange-internet-on-the-move">star on GitHub ⭐</a><br>
+<a href="https://buymeacoffee.com/julienstep9"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="36"></a></p>
+
 <p align="center">
   <a href="https://www.orange-business.com/"><img src="https://raw.githubusercontent.com/juju35/ha-orange-internet-on-the-move/main/images/orange.svg" alt="Orange" height="48"></a>&nbsp;&nbsp;&nbsp;
   <a href="https://www.renault.com/"><img src="https://raw.githubusercontent.com/juju35/ha-orange-internet-on-the-move/main/images/renault.png" alt="Renault" width="48"></a>
